@@ -1,0 +1,3 @@
+java -jar liquibase.jar --driver=com.mysql.jdbc.Driver --classpath=mysql-connector-java-5.1.25.jar --url=jdbc:mysql://192.168.1.31:3306/import?characterEncoding=utf8 --username=root --password=riant-07.net diff --referenceUrl=jdbc:mysql://192.168.1.31:3306/init?characterEncoding=utf8 --referenceUsername=root --referencePassword=riant-07.net diffChangeLog > update.xml
+
+java -jar liquibase.jar --driver=com.mysql.jdbc.Driver --changeLogFile=update.xml --classpath=mysql-connector-java-5.1.25.jar --url=jdbc:mysql://192.168.1.31:3306/import?characterEncoding=utf8 --username=root --password=riant-07.net updateSQL > update.sql
